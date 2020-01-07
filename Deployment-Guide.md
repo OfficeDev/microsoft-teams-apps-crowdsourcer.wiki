@@ -29,16 +29,16 @@ Register Azure AD applications in your tenant's directory for bot.
     -  **Supported account types**: Select "Accounts in any organizational directory"
     -  Leave the "Redirect URI" field blank
     
-    ![Azure AD App registration](images/multitenant_app_creation.png)    
+    ![Azure AD App registration](images/multitenant_app_creation.PNG)    
 3.  Click on the "Register" button.
     
 4.  When the app is registered, you'll be taken to the app's "Overview" page. Copy the **Application (client) ID** and **Directory (tenant) ID**; we will need it later. Verify that the "Supported account types" is set to **Multiple organizations**.
     
-    ![Azure AD Overview page](images/azure-config-app-step3.png)
+    ![Azure AD Overview page](images/azure-config-app-step3.PNG)
     
 5.  On the side rail in the Manage section, navigate to the "Certificates & secrets" section. In the Client secrets section, click on "+ New client secret". Add a description for the secret and select an expiry time. Click "Add".
     
-    ![Azure AD Overview page](images/multitenant_app_secret.png)
+    ![Azure AD Overview page](images/multitenant_app_secret.PNG)
     
 6.  Once the client secret is created, copy its **Value**; we will need it later.
 
@@ -116,7 +116,7 @@ Create Teams app packages:  To be installed to any team.
     
     -   Name this package `Crowdsourcer.zip`.
     -   Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
-        ![Image5](images/ManifestUI.png)
+        ![Image5](images/ManifestUI.PNG)
  
 
 # Step 4: Run the apps in Microsoft Teams
