@@ -14,7 +14,7 @@ To begin, you will need:
     -   Application Insights
     - Function App
 -   A team in Microsoft Teams with your group of members. (You can add and remove team members later!)
--   A copy of the Crowdsourcer app GitHub repo ([https://github.com/OfficeDev/microsoft-teams-crowdsourcer-app](https://github.com/OfficeDev/microsoft-teams-crowdsourcer-app))
+-   A copy of the Crowdsourcer app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-crowdsourcer-app)
 -   A reasonable set of question and answer pairs to set up the knowledge base for the bot.
 
 # Step 1: Register Azure AD applications
@@ -56,7 +56,7 @@ We recommend that you copy these values into a text file, using an application l
 
 1.  Click on the "Deploy to Azure" button below.
 
-[![Deploy to Azure](https://camo.githubusercontent.com/8305b5cc13691600fbda2c857999c4153bee5e43/68747470733a2f2f617a7572656465706c6f792e6e65742f6465706c6f79627574746f6e2e706e67)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-<<To Do>>-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
+[![Deploy to Azure](https://github.com/OfficeDev/microsoft-teams-crowdsourcer-app/wiki/images/AzureDeployButton.png)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2FOfficeDev%2Fmicrosoft-teams-crowdsourcer-app%2Fmaster%2FDeployment%2Fazuredeploy.json)
 
 2.  When prompted, log in to your Azure subscription.
     
