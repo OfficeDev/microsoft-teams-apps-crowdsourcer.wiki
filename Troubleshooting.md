@@ -22,10 +22,10 @@ Either register a new Microsoft Azure AD application or delete the bot registrat
 
 Error : Tried to generate End point keys. 
 
-This happens when the QnA Maker app service does not started on time and hence endpoint keys do not get generated on time even after multiple attempts.  
+This happens when the QnA Maker app service does not start on time and hence endpoint keys do not get generated even after multiple deployment attempts.  
 
 **Fix**
-Delete the existing resources and you may have to retry the entire deployment using ARM template. Please select higher SKUs of app service plan. 
+Delete the existing resources and retry the entire deployment again using ARM template. It is recommended to select higher SKUs of app service plan. 
 
 **Didn't find your problem here?**
 
