@@ -27,9 +27,9 @@ The recommended SKUs for a production environment are:
 
 **Table data operations**:
 
-    -   Storage is called to check knowledge base Id on each QnA API call.
-    -   Total number of read calls in storage = Number of QnA queries = 75000 reads
-    -   Total number of write calls in storage = Number of teams in which app is installed = 20 approx.
+        -   Storage is called to check knowledge base Id on each QnA API call.
+        -   Total number of read calls in storage = Number of QnA queries = 75000 reads
+        -   Total number of write calls in storage = Number of teams in which app is installed = 20 approx.
 
 **Blob data operations**:
 	-   Blob storage is called when messaging extension is used.
