@@ -25,7 +25,7 @@ Error : Tried to generate End point keys.
 This happens when the QnA Maker app service does not started on time and hence endpoint keys do not get generated on time even after multiple attempts.  
 
 **Fix**
-Delete the existing resources and you may have to retry the entire deployment using ARM template. Please select higher SKUs of app service. 
+Delete the existing resources and you may have to retry the entire deployment using ARM template. Please select higher SKUs of app service plan. 
 
 **Didn't find your problem here?**
 
