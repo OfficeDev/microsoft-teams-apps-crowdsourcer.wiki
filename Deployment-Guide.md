@@ -116,7 +116,7 @@ Create Teams app packages:  To be installed to any team.
     
     -   Name this package `Crowdsourcer.zip`.
     -   Make sure that the 3 files are the _top level_ of the ZIP package, with no nested folders.  
-        ![Image5](/wiki/images/ManifestUI.png)
+        ![Image5](images/ManifestUI.png)
  
 
 # Step 4: Run the apps in Microsoft Teams
