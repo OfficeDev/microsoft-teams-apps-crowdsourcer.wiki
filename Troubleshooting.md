@@ -18,14 +18,14 @@ This happens when the Microsoft Azure application ID entered during the setup of
 
 Either register a new Microsoft Azure AD application or delete the bot registration that is currently using the attempted Microsoft Azure application ID.
 
-**1. QnA Maker service endpoint key is not available using ARM deployment template**
+**2. QnA Maker service endpoint key is not available using ARM deployment template**
 
 Error : Tried to generate End point keys. 
 
 This happens when the QnA Maker app service does not started on time and hence endpoint keys do not get generated on time even after multiple attempts.  
 
 **Fix**
-Delete the existing resources and retry the ARM deployment. 
+Delete the existing resources and you may have to retry the entire deployment using ARM template. Please select higher SKUs of app service. 
 
 **Didn't find your problem here?**
 
