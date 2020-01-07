@@ -45,10 +45,10 @@ For Messaging Extension, transformed knowledge base with QnA pairs and metadata 
 
 ## Bot Commands
 
-![Bot Installation](images/Bot_Installation.PNG)
+![Bot Installation](images/Bot_Installation.png)
 
 -  **Ask question:** Bot considers any question after @mention bot as a question and queries QnA Maker to get answer. 
-![Bot Installation](images/Ask_Question.PNG)
+![Bot Installation](images/Ask_Question.png)
 -  **Add question:** Bot has reserved command for ‘Add Question’ to respond back with cards. Add question can be invoked as bot command and also from Messaging extension. 
 
-![Bot Installation](images/Add_Question.PNG)
+![Bot Installation](images/Add_Question.png)
