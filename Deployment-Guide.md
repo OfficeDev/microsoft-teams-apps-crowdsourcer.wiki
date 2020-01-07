@@ -12,7 +12,7 @@ To begin, you will need:
     -   Cognitive Search
     -   QnA Maker Cognitive Service
     -   Application Insights
-    - Function App
+    -   Azure Functions
 -   A team in Microsoft Teams with your group of members. (You can add and remove team members later!)
 -   A copy of the Crowdsourcer app GitHub [repo](https://github.com/OfficeDev/microsoft-teams-crowdsourcer-app)
 -   A reasonable set of question and answer pairs to set up the knowledge base for the bot.
