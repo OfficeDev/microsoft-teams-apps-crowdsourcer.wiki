@@ -92,8 +92,8 @@ We recommend that you copy these values into a text file, using an application l
     
 12.  Once the deployment has finished, you would be directed to a page that has the following fields:
     
-    -   botId - This is the Microsoft Application ID for the Crowdsourcer Bot.
-    -   appDomain - This is the base domain for the Crowdsourcer Bot.
+-   botId - This is the Microsoft Application ID for the Crowdsourcer Bot.
+-   appDomain - This is the base domain for the Crowdsourcer Bot.
 
 
 # Step 3: Create the Teams app packages
@@ -110,7 +110,7 @@ Create Teams app packages:  To be installed to any team.
     -   `developer.termsOfUseUrl`
 3.  Change the `<<botId>>` placeholder to your Azure AD application's ID from above. This is the same GUID that you entered in the template under "Bot Client ID".
     
-4.  In the "validDomains" section, replace the `<<appDomain>>` with your Bot App Service's domain. This will be `[BaseResourceName].azurewebsites.net`. For example if you chose "Crowdsourcer" as the base name, change the placeholder to `Crowdsourcer.azurewebsites.net`.
+4.  In the "validDomains" section, replace the `<<appDomain>>` with your Bot App Service's domain. This will be `[BaseResourceName].azurewebsites.net`. For example if you chose "Crowdsourcer" as the base name, change the placeholder to `crowdsourcer.azurewebsites.net`.
     
 5.  Create a ZIP package with the `manifest.json`,`color.png`, and `outline.png`. The two image files are the icons for your app in Teams.
     
