@@ -14,7 +14,7 @@ All these resources are created in your Azure subscription. None are hosted dire
 
 ## [](/wiki/Datastore#configurationinfo-table)Crowdsourcer table
 
-The **crowdsourcer** table stores data about the teams & knowledge base for the bot. The table has following rows.
+The **crowdsourcer** table stores data about the teams & knowledge base for the bot. The table has following rows :
 
 | Attribute | Comment |  
 |--|--|  
@@ -33,21 +33,23 @@ The **crowdsourcernames** table stores name of users creating or updating the Qn
 |Name| Name of the user. |  
 
 
-**QnA Maker knowledge base**
+## **QnA Maker knowledge base**
+QnA maker is used to store question-answer pairs along with below listed metadata information - 
 
 | Attribute | Comment |
 | -- | -- |
 | Question | Question text added/updated by user. |
 | Answer | Answer text added/updated by user. |
 | teamid | Team Id of team where bot is installed. |
-| createdat | Question creation date. |
+| createdat | Question created##  date. |
 | createdby | User's object ID. |
 | conversationid | Conversation Id for getting original message card. When question is added from task module, conversation id is '#'. |
-| updatedat | Question or answer updation date.  |
+| updatedat | Question or answer updated date.  |
 | updatedby | User's object ID. |
 
 
-**Blob Storage** stores knowledge base with QnA pairs and metadata information.
+## **Crowdsourcer blob storage** 
+Stores knowledge base with QnA pairs and metadata information in JSON format. 
 
 | Attribute | Comment |
 |--|--|
@@ -56,6 +58,6 @@ The **crowdsourcernames** table stores name of users creating or updating the Qn
 | source | Constant value 'Bot'. |
 | questions | Question text added/updated by user. |
 | metadata | Team Id, Created At, Created By, Conversation Id, Updated At, Updated By are saved as metadata |
-| createddate | Question creation date. |
-| updateddate | Question or answer updation date. |
+| createddate | Question created date. |
+| updateddate | Question or answer updated date. |
 | teamid | Team Id of team where bot is installed. |
