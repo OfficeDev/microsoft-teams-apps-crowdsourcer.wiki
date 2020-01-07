@@ -27,14 +27,14 @@ The recommended SKUs for a production environment are:
 
 **Table data operations**:
 
-        -   Storage is called to check knowledge base Id on each QnA API call.
-        -   Total number of read calls in storage = Number of QnA queries = 75000 reads
-        -   Total number of write calls in storage = Number of teams in which app is installed = 20 approx.
+-   Storage is called to check knowledge base Id on each QnA API call.
+-   Total number of read calls in storage i.e. number of QnA queries = 75000 reads
+-   Total number of write calls in storage i.e. number of teams in which app is installed = 20 approx.
 
 **Blob data operations**:
-	-   Blob storage is called when messaging extension is used.
-	-   Total number of read calls in storage = 500 users * 5 search/user/day * 30 (number of days in a month) = 75000
-	-   total number of write calls in storage = 4 calls/hour(Azure Function) * 24 hours/day * 30 days = 2880
+-   Blob storage is called when messaging extension is used.
+-   Total number of read calls in storage = 500 users * 5 search/user/day * 30 (number of days in a month) = 75000
+-   Total number of write calls in storage = 4 calls/hour(Azure Function) * 24 hours/day * 30 days = 2880
 
 ## [](/wiki/costestimate#estimated-cost)Estimated cost
 
