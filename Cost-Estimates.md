@@ -14,7 +14,7 @@ The estimate below assumes:
 The recommended SKUs for a production environment are:
 
 -   QnAMaker: Standard (S0)
--   App Service: Standard (S1)
+-   App Services: Standard (S1)
 -   Azure Search: Basic
     -   Create up to 14 knowledge bases
     -   The Azure Search service cannot be upgraded once it is provisioned, so select a tier that will meet your anticipated needs.
@@ -28,12 +28,12 @@ The recommended SKUs for a production environment are:
 **Table data operations**:
 
 -   Storage is called to check knowledge base Id on each QnA API call.
--   Total number of read calls in storage i.e. number of QnA queries = 75000 reads
--   Total number of write calls in storage i.e. number of teams in which app is installed = 20 approx.
+-   Total number of read calls in storage = Number of QnA queries = 75000 reads
+-   Total number of write calls in storage = 1 (during first time knowledge base creation).
 
 **Blob data operations**:
 -   Blob storage is called when messaging extension is used.
--   Total number of read calls in storage = 500 users * 5 search/user/day * 30 (number of days in a month) = 75000
+-   Total number of read calls in storage = 4 calls/hour(Azure Function) * 24 hours/day * 30 days = 2880
 -   Total number of write calls in storage = 4 calls/hour(Azure Function) * 24 hours/day * 30 days = 2880
 
 ## [](/wiki/costestimate#estimated-cost)Estimated cost
@@ -42,7 +42,7 @@ The recommended SKUs for a production environment are:
 
 Prices were taken from the  [Azure Pricing Overview](https://azure.microsoft.com/en-us/pricing/)  on 27 November 2019, for the West US 2 region.
 
-Use the  [Azure Pricing Calculator](https://azure.com/e/93803247698645e0bf98ad6a2f35f509)  to model different service tiers and usage patterns.
+Use the  [Azure Pricing Calculator](https://azure.com/e/758a7d26c05a4d64845ed1e181df55e6)  to model different service tiers and usage patterns.
 
 
 |  Resource |  Tier |  Load |  Monthly price |   
@@ -51,11 +51,12 @@ Use the  [Azure Pricing Calculator](https://azure.com/e/93803247698645e0bf98ad6a
 |Storage account (Blob)|Standard_LRS|< 1GB data, 5,000 write operations, 5,000 read operations|$0.05|
 |  Bot Channels Registration | F0  |  N/A | Free  |
 |  App Service Plan | S1  | 744 hours  | $74.40  |
-|  App Service (Messaging Extension)| -|  |(charged to App Service Plan)|
+|  App Service (Messaging Extension)| - |  |(charged to App Service Plan)|
 |  Application Insights (Messaging Extension) | -  |  < 5GB data | (free up to 5 GB)|
+|  App Service Plan (QnA Maker) | S1  | 744 hours  | $74.40  |
 |QnAMaker Cognitive Service|S0||$10|
 |Azure Search|B||$75.14|
-|App Service (QnAMaker)|F0||(charged to App Service Plan)|
+|App Service (QnAMaker)| - ||(charged to App Service Plan)|
 |Application Insights (QnAMaker)||< 5GB data|(free up to 5 GB)|
 |Azure Function|Dedicated|4 executions/hour * 24 hours/day * 30 days = 2880 executions|(free up to 1 million executions)|
-|**Total**|||**$159.65**|
+|**Total**|||**$234.05**|
