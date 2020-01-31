@@ -12,30 +12,15 @@ Following events and traces are getting logged by Crowdsourcer Bot:
 
 `traces`:
 
-
-- Knowledge base created `Knowledgebase Id`.
- 
-
-- Knowledge base mapping created `Team Id`, `Knowledgebase Id`.
- 
-
 - Bot added to team `Conversation Id`.
 
- 
+`customEvents`:
 
-The `customEvents` event:
-
-
- 
-- Basic activity info: `Event Name`, `Team Id`
-
-
-- Basic user info: `UserAadObjectId`
- 
+- `Event Name` i.e. `Question added` , `Question deleted`, 'Question updated', 'Question asked'
+- Properties info: `UserAadObjectId`, `Team Id`
 
  *Application Insights queries:*
  
-
 - This query gives total number of unique users of bot.
 ```
 customEvents
