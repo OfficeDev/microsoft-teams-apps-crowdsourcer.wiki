@@ -9,11 +9,9 @@ The **Crowdsourcer Bot** application has the following main components:
 
 - **QnA Maker**: Resources that comprise the QnA Maker cognitive service, which implements the "FAQ" part of the application. The installer creates a [knowledge base](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/knowledge-base) using the [tools](https://docs.microsoft.com/en-us/azure/cognitive-services/qnamaker/concepts/development-lifecycle-knowledge-base) provided by QnA Maker.
 
-- **Azure Function**: Time triggered azure function is used to publish knowledge base every 15 minutes. QnA Maker CRUD operations are carried out in bot and changes are published every 15 min to knowledge base. Azure functions also downloads the latest published knowledge base and upload it in azure blob storage which is further used to show Qna pairs in messaging extension. 
+-  **Azure Function**: Time triggered azure function is used to create knowledge base (if not exist) and publish knowledge base every 15 minutes. Azure functions post publish downloads the knowledge base and store it in azure blob as QnA pairs JSON string. 
 
 - **Crowdsourcer Bot**: Crowdsourcer Bot helps a group of people (team) collaborate to obtain voluntary answers to their queries in a fun and transparent manner. It works on the principle of tapping on to the crowd intelligence and collective wisdom of the group.
-
-
 
 - The knowledge base (KB) in QnA Maker is presented in a team as  conversational bot interface. Through the bot, the user can ask questions, add, update, delete & view questions.
 
@@ -40,6 +38,6 @@ The bot is built using the [Bot Framework SDK v4 for .NET](https://docs.microsof
 For Messaging Extension, transformed knowledge base with QnA pairs and metadata information is stored in blob storage in JSON format by azure function. The same is shown by Crowdsourcer messaging extension for respective section and search categories using Azure search service. Azure function runs at defined interval to update latest data from knowledge base into blob storage.
 
 ## Bot Commands
--  **Ask question:** Bot considers any question after @mention bot as a question and queries QnA Maker to get answer. The response card will have additional action buttons to add/edit/delete the Qna pair. Once updated the Qna pair is added to QnA Maker test knowledge base. Bot replies back in the original conversation to show the trail history of all operations performed in Qna pair. 
+-  **Ask question:** Bot considers any question after @mention bot as a question and queries QnA Maker to get answer. The response card will have additional action buttons to add/edit/delete the QnA pair. Once updated the QnA pair is added to QnA Maker test knowledge base. Bot replies back in the original conversation to show the trail history of all operations performed in QnA pair. 
 -  **Add question:** Bot has reserved command for ‘Add Question’ to respond back with cards. Add question can be invoked as bot command and also from messaging extension. 
 
