@@ -30,11 +30,12 @@ Delete the existing resources and retry the entire deployment again using ARM te
 **3. Error on bot installation in channel, instead of a welcome message.**
 
 Error : Sorry, it looks like something went wrong.
+
 This could happen if Azure function has failed to run correctly during startup and/or the bot is installed before azure function set up is completed. 
 
 **Fix**
 * Please wait for 15 minutes until the Azure function new iteration spun up and create the Knowledge base in QnA Maker.
-* If the issue still persists, please check the Azure functions 'Monitor' blade to get more information related to error. 
+* If the issue still persists, please check the Azure functions 'Monitor' blade to get more information related to error or go to storage account > fileshares > logfiles > applications > functions > function name > log traces 
 
 **Didn't find your problem here?**
 
